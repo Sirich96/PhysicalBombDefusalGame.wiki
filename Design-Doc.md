@@ -14,6 +14,12 @@ Rechargeable battery
 
 Servo motors for fancy movements
 
+Battery Indicator
+
+On/Off Switch
+
+Randomize button
+
 ## **Timer:**
 4 digit seven segment displays with two strike indicators and a speaker.
 
