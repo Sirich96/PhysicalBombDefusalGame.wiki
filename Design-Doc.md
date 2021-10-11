@@ -12,7 +12,7 @@ Arduino(?)
 
 Rechargeable battery
 
-Servo motors for fancy movements
+Servo motors for fancy "James Bond style" moving panels
 
 Battery Indicator
 
