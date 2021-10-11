@@ -33,7 +33,9 @@ Large clear button with LED for different colors, either a screen inside or near
 4 OLED screen buttons to display different symbols
 
 ## **Simon Says:**
-Red, Green, Blue, and Yellow LED lit buttons, with buzzer/beeper.
+Red, Green, Blue, and Yellow LED lit buttons
+(https://www.amazon.com/Baomain-Button-Switch-Momentary-Square/dp/B01N4D4750/ref=sr_1_10?dchild=1&keywords=LED+buttons&qid=1633922565&sr=8-10)
+buzzer/beeper.
 
 ## **Who’s on First:**
 6 OLED screen buttons + small display for words, and 3 LED indicators for stages.
