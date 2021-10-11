@@ -48,15 +48,15 @@ LED for blinking out Morse Code, Aircraft Radio Tuner, and button to send(?)
 RGB LEDs lighting 6 vertical acrylic lines, 6 buttons to “cut” each wire, an LED and a “star” indicator for each wire.
 
 ## **Wire Sequences:**
-3 buttons to cut, up/down buttons, and Either…
-Screen to display each set of 3 wires or...
-Matrix of RGB LED lit acrylic lines.
+3 buttons to cut, up/down buttons, and Either...
+1. Screen to display each set of 3 wires or...
+2. Matrix of RGB LED lit acrylic lines.
 
 ## **Mazes:**
-6x6 Matrix of LED clusters
-   White: Current position
-   Red: Goal
-   Green: Maze Identifier “Circles”
+6x6 Matrix of LED clusters.
+1. White: Current position
+2. Red: Goal
+3. Green: Maze Identifier “Circles”
 
 ## **Word Scramble:**
 5 letter word display with 10 up/down buttons, and a submit button.
@@ -75,9 +75,9 @@ Small Bar graph with Spring-loaded lever(or input of some kind?)
 
 ## **Identification Batteries:**
 3 or 4 motorized three sided rotating drums with either:
-No battery.
-2 mock AA batteries.
-1 mock D battery.
+1. No battery.
+2. 2 mock AA batteries.
+3. 1 mock D battery.
 
 ## **Identification Ports:**
 Possibly a similar drum design to the identification batteries?
