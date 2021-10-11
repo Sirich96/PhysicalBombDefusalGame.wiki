@@ -65,7 +65,7 @@ RGB LEDs lighting 6 vertical acrylic lines, 6 buttons to “cut” each wire, an
 Small text display and Y/N buttons.
 
 ## **Capacitor Discharge:**
-Small Bar graph with Spring-loaded lever(or input of some kind?)
+Small Bar graph with Spring-loaded lever (or input of some kind?)
 
 ## **The Knob:**
 12 Identifier LEDs, 4 direction knob, and motorized “UP” ring.
