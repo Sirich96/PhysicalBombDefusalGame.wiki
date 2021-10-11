@@ -5,9 +5,13 @@ Each module will also require at least 1 LED for indicating completion/incorrect
 
 ## **Case:**
 Large pelican case
+
 Raspberry Pi(?)
+
 Arduino(?)
+
 Rechargeable battery
+
 Servo motors for fancy movements
 
 ## **Timer:**
